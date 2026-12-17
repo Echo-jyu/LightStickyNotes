@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+.light_sticky_notes.json
+.light_sticky_notes.json.tmp
